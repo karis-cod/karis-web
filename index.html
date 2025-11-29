@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BITSPIRE Tech Academy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <meta name="description" content="BITSPIRE — a modern tech academy for web, data and cloud skills.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo-wrap">
+        <div class="logo-badge">B</div>
+        <div class="logo">BITSPIRE</div>
+      </div>
+      <nav class="nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero modeled after provided design -->
+    <section id="home" class="hero">
+      <div class="hero-inner container">
+        <div class="hero-left">
+          <div class="overlay-card animate-on-scroll">
+            <h2>Thoughtful, collaborative and insightful</h2>
+            <p class="small">We develop practical courses and projects that enable our students to enhance their competitive advantage.</p>
+          </div>
+        </div>
+        <div class="hero-right">
+          <img src="img/hero-img.png" alt="Hero banner" class="hero-image" />
+          <div class="hero-content animate-on-scroll">
+            <ul class="checklist">
+              <li>Establish and act toward achieving goals</li>
+              <li>Increased level of engagement</li>
+              <li>Safe place to gain perspective</li>
+              <li>Build personal awareness</li>
+            </ul>
+            <p class="muted">Turpis egestas integer eget aliquet nibh praesent. Vitae et leo duis ut diam quam nulla porttitor massa. Quis lectus nulla at volutpat diam ut venenatis tellus.</p>
+            <a class="btn primary" href="#courses">Read More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features / Why choose us -->
+    <section class="container features">
+      <div class="feature-list">
+        <h2>Why BITSPIRE</h2>
+        <ul>
+          <li>Project-based curriculum taught by industry mentors</li>
+          <li>Career support & portfolio reviews</li>
+          <li>Flexible schedules & remote-friendly</li>
+          <li>Certificate of completion</li>
+        </ul>
+      </div>
+      <div class="feature-cta">
+        <p>Join cohorts that build real products and ship them to users. Learn modern tools and best practices.</p>
+        <a class="btn ghost" href="#contact">Apply Now</a>
+      </div>
+    </section>
+
+    <!-- About / signature style section -->
+    <section id="about" class="about container signature-section animate-on-scroll">
+      <h2>The Built Wall Construction More Than 30 Years On Building Market</h2>
+      <p class="muted">We are a diversified construction company, made up of teams of people who are proven in their industries. All working to design, build, transport, operate, and maintain projects all over the USA. But we believe that projects are about more than concrete and steel. We value our clients and their opinion and try to meet expectations.</p>
+    </section>
+
+    <!-- Projects / image combined -->
+    <section id="courses" class="container projects">
+      <div class="projects-text animate-on-scroll">
+        <h3>Working on Exclusive Projects</h3>
+        <p class="muted">Considered use dispatched melancholy sympathize discretion led. Oh feel it up to till like. He an thing rapid these after going drawn or. Timed she his law the spot round relier. In surprise concerns informed betrayed he learning is ye. Ignorant formerly so yet blessing. He as spoke avoid given downs money on we. Of properly carriage shutters ye as wandered up repeated moreover.</p>
+        <a class="btn ghost" href="#contact">Read More</a>
+      </div>
+        <div class="projects-image">
+        <img class="animate-on-scroll" src="img/project-img.jpg" alt="Project image" />
+      </div>
+    </section>
+
+    <!-- Gallery: students and academy photos -->
+    <section id="gallery" class="container gallery">
+      <h3>Inside BITSPIRE</h3>
+      <p class="muted">Snapshots from our classes, workshops, and student projects.</p>
+      <div class="gallery-grid">
+        <figure class="animate-on-scroll">
+          <img src="img/student-tech1.svg" alt="Student working on laptop">
+          <figcaption>Student Workshop</figcaption>
+        </figure>
+        <figure class="animate-on-scroll">
+          <img src="img/class-img.jpg" alt="Students in classroom">
+          <figcaption>Classroom Session</figcaption>
+        </figure>
+        <figure class="animate-on-scroll">
+          <img src="img/lab-img.jpg" alt="Instructor demo">
+          <figcaption>Instructor Demo</figcaption>
+        </figure>
+        <figure class="animate-on-scroll">
+          <img src="img/project-img.jpg" alt="Tech lab">
+          <figcaption>Tech Lab</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section id="contact" class="contact container">
+      <h3>Get In Touch</h3>
+      <p>Questions about courses, scholarships, or hiring our graduates? Reach out and we'll reply within 48 hours.</p>
+      <form class="contact-form" action="#" onsubmit="alert('Demo form — replace action with your endpoint'); return false;">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Email address" required>
+        <textarea name="message" rows="4" placeholder="Message (which course are you interested in?)"></textarea>
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <strong>BITSPIRE</strong> — All rights reserved     created by karis 💙</div>
+      <div class="footer-links"><a href="#">Privacy</a> · <a href="#">Terms</a></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
